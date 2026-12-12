@@ -5,6 +5,6 @@
 index.html: 1440 bytes
 styles.css: 7900 bytes
 server.js: 4782 bytes
-src/app.js: 50897 bytes
+src/app.js: 51527 bytes
 src/sim.js: 6744 bytes
 Build check passed (native browser modules; no transpilation).

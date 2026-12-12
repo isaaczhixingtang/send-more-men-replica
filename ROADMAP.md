@@ -11,7 +11,7 @@ Bannerfall is an original desktop browser battle studio. Its soldiers, factions,
 | Long-form modes | Persistent Roll Your Rabble waves, six-tier Hero Gauntlet, 4/8/16 fighter bracket, and Veteran's Journey company record |
 | Creation studio | Unit pixel painter, stats, mounts and traits; army assembler with crafted gear; weapon and shield maker; emblem painter; terrain map painter |
 | Online | Browser WebSocket rooms for 1v1, ranked 1v1 and two-player co-op; synchronized host battle positions; server-local ladder, room code and preset signals |
-| Community and progress | Publish/subscribe on the running server, browser-local saved progress, JSON export/import, achievements, replay timeline, field guide |
+| Community and progress | Publish/subscribe on the running server, browser-local saved progress, JSON export/import, achievements, replay timeline, six playable field-guide lessons |
 | Languages | Seven selectable language preferences. Full interface translation remains a roadmap item below. |
 
 ## Next milestones

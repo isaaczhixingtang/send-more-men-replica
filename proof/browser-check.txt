@@ -19,7 +19,7 @@ screenshot 18-shield-editor
 screenshot 19-map-editor
 screenshot 20-emblem-editor
 creation and share passed
-two-client room passed W0J1V
+two-client room passed YLK2F
 screenshot 21-rules
 battle and replay passed
 browser errors []

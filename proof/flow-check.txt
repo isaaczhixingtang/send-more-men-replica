@@ -1,1 +1,1 @@
-Flow tests passed: 112 armies, language selection, scenario, rabble, gauntlet, bracket, veterans, map editor, two-client co-op sync.
+Flow tests passed: 112 armies, language selection, scenario, rabble, gauntlet, bracket, veterans, map editor, six playable lessons, two-client co-op sync.
