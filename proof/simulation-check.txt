@@ -1,0 +1,6 @@
+
+> bannerfall-browser-battles@1.0.0 test
+> node tests/simulation.test.js
+
+{"soldiers":1000,"steps":300,"simulatedSeconds":10,"wallMs":1013,"kills":[272,307],"alive":[193,228]}
+Simulation tests passed.

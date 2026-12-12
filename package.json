@@ -1,0 +1,9 @@
+{
+  "name": "bannerfall-browser-battles",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"start":"node server.js","test":"node tests/simulation.test.js","build":"node scripts/build.js"},
+  "dependencies": {"ws":"^8.18.3"},
+  "devDependencies": {"playwright":"^1.56.1"}
+}

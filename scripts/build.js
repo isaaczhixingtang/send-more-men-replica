@@ -1,0 +1,1 @@
+import fs from 'node:fs';import path from 'node:path';const files=['index.html','styles.css','server.js','src/app.js','src/sim.js'];for(const f of files){let s=fs.readFileSync(f,'utf8');if(!s.trim())throw Error(`${f} empty`);console.log(`${f}: ${s.length} bytes`)}console.log('Build check passed (native browser modules; no transpilation).');

@@ -1,0 +1,3 @@
+Recorded result: 100 fallen · 18 seconds of combat
+Battle recording: proof/battle-flow.webm 1791143 bytes
+Browser errors: []
