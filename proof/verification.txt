@@ -1,0 +1,63 @@
+=== Build check ===
+
+> bannerfall-browser-battles@1.0.0 build
+> node scripts/build.js
+
+index.html: 1440 bytes
+styles.css: 7900 bytes
+server.js: 4782 bytes
+src/app.js: 51527 bytes
+src/sim.js: 6744 bytes
+Build check passed (native browser modules; no transpilation).
+
+=== 1,000-fighter simulation ===
+
+> bannerfall-browser-battles@1.0.0 test
+> node tests/simulation.test.js
+
+{"soldiers":1000,"steps":300,"simulatedSeconds":10,"wallMs":1015,"kills":[272,307],"alive":[193,228]}
+Simulation tests passed.
+
+=== Browser flow tests ===
+Flow tests passed: 112 armies, language selection, scenario, rabble, gauntlet, bracket, veterans, map editor, six playable lessons, two-client co-op sync.
+
+=== Editor integration ===
+Editor integration passed: painted mounted unit, crafted weapon and shield, assembled army, battle deployment.
+
+=== Ranked online room ===
+Ranked room and server ladder passed.
+
+=== Browser service ===
+{"ok":true,"rooms":0,"shares":2}
+
+=== Screenshot and interaction capture ===
+screenshot 01-battle-setup
+screenshot 02-deployment-1000
+screenshot 03-battle-1000
+screenshot 04-soldier-control
+screenshot 05-result
+screenshot 06-replay
+screenshot 07-scenarios
+screenshot 08-rabble
+screenshot 09-tournaments
+screenshot 10-veterans
+screenshot 11-creation-studio
+screenshot 12-online
+screenshot 13-library
+screenshot 14-guide
+screenshot 15-profile
+screenshot 16-army-editor
+screenshot 17-weapon-editor
+screenshot 18-shield-editor
+screenshot 19-map-editor
+screenshot 20-emblem-editor
+creation and share passed
+two-client room passed YLK2F
+screenshot 21-rules
+battle and replay passed
+browser errors []
+
+=== Battle recording ===
+Recorded result: 100 fallen · 18 seconds of combat
+Battle recording: proof/battle-flow.webm 1791143 bytes
+Browser errors: []

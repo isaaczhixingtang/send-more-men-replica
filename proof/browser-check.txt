@@ -1,0 +1,25 @@
+screenshot 01-battle-setup
+screenshot 02-deployment-1000
+screenshot 03-battle-1000
+screenshot 04-soldier-control
+screenshot 05-result
+screenshot 06-replay
+screenshot 07-scenarios
+screenshot 08-rabble
+screenshot 09-tournaments
+screenshot 10-veterans
+screenshot 11-creation-studio
+screenshot 12-online
+screenshot 13-library
+screenshot 14-guide
+screenshot 15-profile
+screenshot 16-army-editor
+screenshot 17-weapon-editor
+screenshot 18-shield-editor
+screenshot 19-map-editor
+screenshot 20-emblem-editor
+creation and share passed
+two-client room passed YLK2F
+screenshot 21-rules
+battle and replay passed
+browser errors []
