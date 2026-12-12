@@ -1,0 +1,22 @@
+
+> bannerfall-browser-battles@1.0.0 test
+> node tests/simulation.test.js
+
+{"soldiers":1000,"steps":300,"simulatedSeconds":10,"wallMs":681,"kills":[376,312],"alive":[188,124]}
+Simulation tests passed.
+Injury zones, fatal head hits, and persistent body frame state passed.
+Leg wounds reduce controlled movement speed.
+
+> bannerfall-browser-battles@1.0.0 build
+> node scripts/build.js
+
+index.html: 1440 bytes
+styles.css: 7900 bytes
+server.js: 4782 bytes
+src/app.js: 53451 bytes
+src/sim.js: 7546 bytes
+Build check passed (native browser modules; no transpilation).
+
+Browser flow: passed existing two-client co-op and game-mode flow test on port 4174; no browser errors.
+Replay screenshot: captured from saved replay; no browser errors.
+Recording: captured live battle; no browser errors.
